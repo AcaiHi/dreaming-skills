@@ -1,0 +1,27 @@
+[
+  {
+    "id": "EV-01",
+    "hypothesis_id": "H1",
+    "change_type": "fix | extract | propose | prune | guard",
+    "eval_method": "baseline_vs_treatment | ablation | ab_comparison | regression",
+    "target": "path/to/workflow-or-tool",
+    "scenario": "Realistic task prompt or input phrased naturally without leaking rules",
+    "edge_case": true,
+    "assertions": [
+      "Observable checkable outcome 1",
+      "Observable checkable outcome 2"
+    ],
+    "baseline_result": {
+      "status": "fail | pass",
+      "steps": 0,
+      "notes": "What happened before the change (or with the old workflow / full rule set)"
+    },
+    "candidate_result": {
+      "status": "pass | fail",
+      "steps": 0,
+      "notes": "What happened in a fresh context after the change (or with the pruned / proposed workflow)"
+    },
+    "verdict": "ship | revert | iterate",
+    "rationale": "Evidence-based reason for keeping, reverting, or iterating"
+  }
+]
