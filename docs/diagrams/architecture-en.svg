@@ -1,0 +1,184 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1190" height="1186" viewBox="0 0 1190 1186">
+<rect x="0" y="0" width="1190" height="1186" fill="#FFFFFF"/>
+<title>dreaming-skills Dual-Mode Evolution &amp; Nightly Dreaming Architecture</title>
+
+<!-- Phase swimband fills -->
+<rect x="4" y="4" width="1182" height="269" fill="#F8FAFC"/>
+<rect x="4" y="275" width="1182" height="425.7" fill="#F0FDFA"/>
+<rect x="4" y="702.7" width="1182" height="192" fill="#EFF6FF"/>
+<rect x="4" y="896.7" width="1182" height="253" fill="#FFFBEB"/>
+<!-- Phase left accent bars -->
+<rect x="4" y="4" width="4" height="269" fill="#475569"/>
+<rect x="4" y="275" width="4" height="425.7" fill="#0D9488"/>
+<rect x="4" y="702.7" width="4" height="192" fill="#2563EB"/>
+<rect x="4" y="896.7" width="4" height="253" fill="#D97706"/>
+<!-- Phase dividers -->
+<g stroke="#E2E8F0" stroke-width="1">
+<line x1="4" y1="274" x2="1186" y2="274"/>
+<line x1="4" y1="701.7" x2="1186" y2="701.7"/>
+<line x1="4" y1="895.7" x2="1186" y2="895.7"/>
+<line x1="4" y1="1150.7" x2="1186" y2="1150.7"/>
+</g>
+
+<!-- Control flow edges -->
+<path d="M545.44 154 V166" stroke="#334155" stroke-width="1.2" fill="none"/>
+<path d="M722 66 H553.44 Q545.44 66 545.44 74 V100" stroke="#334155" stroke-width="1.2" fill="none"/>
+<path d="M545.44 220 V238 Q545.44 246 553.44 246 H719" stroke="#334155" stroke-width="1.2" fill="none"/>
+<path d="M945.18 154 V166" stroke="#334155" stroke-width="1.2" fill="none"/>
+<path d="M750 66 H937.18 Q945.18 66 945.18 74 V100" stroke="#334155" stroke-width="1.2" fill="none"/>
+<path d="M945.18 196 V238 Q945.18 246 937.18 246 H753" stroke="#334155" stroke-width="1.2" fill="none"/>
+<path d="M736 36 V48" stroke="#334155" stroke-width="1.2" fill="none"/>
+<path d="M736 255 V333" stroke="#334155" stroke-width="1.2" fill="none"/>
+<path d="M583 439 V451" stroke="#334155" stroke-width="1.2" fill="none"/>
+<path d="M722 351 H591 Q583 351 583 359 V385" stroke="#334155" stroke-width="1.2" fill="none"/>
+<path d="M750 351 H881 Q889 351 889 359 V385" stroke="#334155" stroke-width="1.2" fill="none"/>
+<path d="M889 439 V493 Q889 501 881 501 H753" stroke="#334155" stroke-width="1.2" fill="none"/>
+<path d="M722 559.7 H591 Q583 559.7 583 567.7 V593.7" stroke="#334155" stroke-width="1.2" fill="none"/>
+<path d="M583 647.7 V665.7 Q583 673.7 591 673.7 H719" stroke="#334155" stroke-width="1.2" fill="none"/>
+<path d="M750 559.7 H881 Q889 559.7 889 567.7 V593.7" stroke="#334155" stroke-width="1.2" fill="none"/>
+<path d="M889 647.7 V665.7 Q889 673.7 881 673.7 H753" stroke="#334155" stroke-width="1.2" fill="none"/>
+<path d="M736 510 V541.7" stroke="#334155" stroke-width="1.2" fill="none"/>
+<path d="M736 682.7 V714.7" stroke="#334155" stroke-width="1.2" fill="none"/>
+<path d="M736 768.7 V780.7" stroke="#334155" stroke-width="1.2" fill="none"/>
+<path d="M736 834.7 V846.7" stroke="#334155" stroke-width="1.2" fill="none"/>
+<path d="M736 876.7 V954.7" stroke="#334155" stroke-width="1.2" fill="none"/>
+<path d="M722 972.7 H562.7 Q554.7 972.7 554.7 980.7 V1006.7" stroke="#334155" stroke-width="1.2" fill="none"/>
+<path d="M554.7 1060.7 V1078.7 Q554.7 1086.7 562.7 1086.7 H719" stroke="#334155" stroke-width="1.2" fill="none"/>
+<path d="M750 972.7 H910.96 Q918.96 972.7 918.96 980.7 V1006.7" stroke="#334155" stroke-width="1.2" fill="none"/>
+<path d="M918.96 1060.7 V1078.7 Q918.96 1086.7 910.96 1086.7 H753" stroke="#334155" stroke-width="1.2" fill="none"/>
+<path d="M736 1095.7 V1107.7" stroke="#334155" stroke-width="1.2" fill="none"/>
+<polygon points="545.44,172 541.94,165 548.94,165" fill="#334155"/>
+<polygon points="545.44,106 541.94,99 548.94,99" fill="#334155"/>
+<polygon points="725,246 718,242.5 718,249.5" fill="#334155"/>
+<polygon points="945.18,172 941.68,165 948.68,165" fill="#334155"/>
+<polygon points="945.18,106 941.68,99 948.68,99" fill="#334155"/>
+<polygon points="747,246 754,242.5 754,249.5" fill="#334155"/>
+<polygon points="736,54 732.5,47 739.5,47" fill="#334155"/>
+<polygon points="736,339 732.5,332 739.5,332" fill="#334155"/>
+<polygon points="583,457 579.5,450 586.5,450" fill="#334155"/>
+<polygon points="583,391 579.5,384 586.5,384" fill="#334155"/>
+<polygon points="889,391 885.5,384 892.5,384" fill="#334155"/>
+<polygon points="747,501 754,497.5 754,504.5" fill="#334155"/>
+<polygon points="583,599.7 579.5,592.7 586.5,592.7" fill="#334155"/>
+<polygon points="725,673.7 718,670.2 718,677.2" fill="#334155"/>
+<polygon points="889,599.7 885.5,592.7 892.5,592.7" fill="#334155"/>
+<polygon points="747,673.7 754,670.2 754,677.2" fill="#334155"/>
+<polygon points="736,547.7 732.5,540.7 739.5,540.7" fill="#334155"/>
+<polygon points="736,720.7 732.5,713.7 739.5,713.7" fill="#334155"/>
+<polygon points="736,786.7 732.5,779.7 739.5,779.7" fill="#334155"/>
+<polygon points="736,852.7 732.5,845.7 739.5,845.7" fill="#334155"/>
+<polygon points="736,960.7 732.5,953.7 739.5,953.7" fill="#334155"/>
+<polygon points="554.7,1012.7 551.2,1005.7 558.2,1005.7" fill="#334155"/>
+<polygon points="725,1086.7 718,1083.2 718,1090.2" fill="#334155"/>
+<polygon points="918.96,1012.7 915.46,1005.7 922.46,1005.7" fill="#334155"/>
+<polygon points="747,1086.7 754,1083.2 754,1090.2" fill="#334155"/>
+<polygon points="736,1113.7 732.5,1106.7 739.5,1106.7" fill="#334155"/>
+
+<!-- Side rails -->
+<path d="M722 864.7 H32 Q24 864.7 24 856.7 V539.7 Q24 531.7 32 531.7 H729.5" stroke="#0D9488" stroke-width="1.8" fill="none"/>
+<polygon points="736,531.7 728.5,527.9 728.5,535.5" fill="#0D9488"/>
+<path d="M959.18 184 H1157 Q1165 184 1165 192 V1114.7 Q1165 1122.7 1157 1122.7 H751.5" stroke="#2563EB" stroke-width="1.6" fill="none"/>
+<polygon points="745,1122.7 752.5,1118.9 752.5,1126.5" fill="#2563EB"/>
+
+<!-- UML nodes -->
+<circle cx="736" cy="29" r="7" fill="#0F172A"/>
+<rect x="407.44" y="106" width="276" height="48" rx="7" fill="#FFFFFF" stroke="#0D9488" stroke-width="1.4"/>
+<rect x="407.44" y="172" width="276" height="48" rx="7" fill="#FFFFFF" stroke="#475569" stroke-width="1.4"/>
+<rect x="807.18" y="106" width="276" height="48" rx="7" fill="#FFFFFF" stroke="#2563EB" stroke-width="1.4"/>
+<polygon points="945.18,172 959.18,184 945.18,196 931.18,184" fill="#FFFFFF" stroke="#475569" stroke-width="1.4"/>
+<polygon points="736,54 750,66 736,78 722,66" fill="#FFFFFF" stroke="#475569" stroke-width="1.4"/>
+<rect x="445" y="391" width="276" height="48" rx="7" fill="#FFFFFF" stroke="#D97706" stroke-width="1.4"/>
+<circle cx="583" cy="466" r="9" fill="#FFFFFF" stroke="#0F172A" stroke-width="1.4"/>
+<circle cx="583" cy="466" r="5" fill="#0F172A"/>
+<rect x="751" y="391" width="276" height="48" rx="7" fill="#FFFFFF" stroke="#0D9488" stroke-width="1.4"/>
+<polygon points="736,339 750,351 736,363 722,351" fill="#FFFFFF" stroke="#0D9488" stroke-width="1.4"/>
+<rect x="445" y="599.7" width="276" height="48" rx="7" fill="#FFFFFF" stroke="#0D9488" stroke-width="1.4"/>
+<rect x="751" y="599.7" width="276" height="48" rx="7" fill="#FFFFFF" stroke="#475569" stroke-width="1.4"/>
+<polygon points="736,547.7 750,559.7 736,571.7 722,559.7" fill="#FFFFFF" stroke="#0D9488" stroke-width="1.4"/>
+<rect x="598" y="720.7" width="276" height="48" rx="7" fill="#FFFFFF" stroke="#0D9488" stroke-width="1.4"/>
+<rect x="598" y="786.7" width="276" height="48" rx="7" fill="#FFFFFF" stroke="#2563EB" stroke-width="1.4"/>
+<polygon points="736,852.7 750,864.7 736,876.7 722,864.7" fill="#FFFFFF" stroke="#2563EB" stroke-width="1.4"/>
+<rect x="416.7" y="1012.7" width="276" height="48" rx="7" fill="#FFFFFF" stroke="#0D9488" stroke-width="1.4"/>
+<rect x="780.96" y="1012.7" width="276" height="48" rx="7" fill="#FFFFFF" stroke="#D97706" stroke-width="1.4"/>
+<polygon points="736,960.7 750,972.7 736,984.7 722,972.7" fill="#FFFFFF" stroke="#D97706" stroke-width="1.4"/>
+<circle cx="736" cy="1122.7" r="9" fill="#FFFFFF" stroke="#0F172A" stroke-width="1.4"/>
+<circle cx="736" cy="1122.7" r="5" fill="#0F172A"/>
+
+<!-- Merge nodes -->
+<polygon points="736,237 747,246 736,255 725,246" fill="#FFFFFF" stroke="#475569" stroke-width="1.4"/>
+<polygon points="736,492 747,501 736,510 725,501" fill="#FFFFFF" stroke="#0D9488" stroke-width="1.4"/>
+<polygon points="736,664.7 747,673.7 736,682.7 725,673.7" fill="#FFFFFF" stroke="#0D9488" stroke-width="1.4"/>
+<polygon points="736,1077.7 747,1086.7 736,1095.7 725,1086.7" fill="#FFFFFF" stroke="#D97706" stroke-width="1.4"/>
+
+<!-- Step labels -->
+<text x="545.44" y="126" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="bold" fill="#0F172A">Audit 30-day sessions and OSS repos</text>
+<text x="545.44" y="142" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="9" fill="#64748B">parse-session scan/grep + skill-lint check</text>
+<text x="545.44" y="192" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="bold" fill="#0F172A">Surface workarounds and Prune items</text>
+<text x="545.44" y="208" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="9" fill="#64748B">Open sanitized Issues via evolution-plan.md</text>
+<text x="945.18" y="126" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="bold" fill="#0F172A">Query allowlisted repos for open items</text>
+<text x="945.18" y="142" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="9" fill="#64748B">Fetch agent-patch PRs and agent-feedback Issues</text>
+<text x="583" y="411" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="bold" fill="#0F172A">Review diff via read-only subagent</text>
+<text x="583" y="427" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="9" fill="#64748B">Never run untrusted code; label needs-maintainer</text>
+<text x="889" y="411" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="bold" fill="#0F172A">Run Mission Alignment Gate check</text>
+<text x="889" y="427" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="9" fill="#64748B">Audit vs target AGENTS.md and designing-skills</text>
+<text x="583" y="619.7" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="bold" fill="#0F172A">Integrate workaround or polish Draft PR</text>
+<text x="583" y="635.7" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="9" fill="#64748B">Add -race tests, bilingual docs, CHANGELOG.md</text>
+<text x="889" y="619.7" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="bold" fill="#0F172A">Deflect to Cookbook or maintainer</text>
+<text x="889" y="635.7" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="9" fill="#64748B">Log Explicit Drops and protect core simplicity</text>
+<text x="736" y="740.7" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="bold" fill="#0F172A">Execute fresh-context Fresh Eval</text>
+<text x="736" y="756.7" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="9" fill="#64748B">Follow eval-playbook.md; save eval-record.json</text>
+<text x="736" y="806.7" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="bold" fill="#0F172A">Push feature branch to trigger CI</text>
+<text x="736" y="822.7" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="9" fill="#64748B">Run skill-hygiene.yml@v1 and footprint guard</text>
+<text x="554.7" y="1032.7" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="bold" fill="#0F172A">Squash Merge and tag SemVer Release</text>
+<text x="554.7" y="1048.7" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="9" fill="#64748B">Emit morning report for local deploy.py --sync-oss</text>
+<text x="918.96" y="1032.7" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="bold" fill="#0F172A">Convert to Ready PR for human review</text>
+<text x="918.96" y="1048.7" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="9" fill="#64748B">Label needs-maintainer (+ needs-windows-e2e)</text>
+
+<!-- Guard and branch labels -->
+<text x="736" y="90" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10" fill="#0F172A">Select evolution mode?</text>
+<text x="633.72" y="60" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="9.5" fill="#0F172A">[Mode A: Local Macro Overview]</text>
+<text x="923.18" y="187.5" text-anchor="end" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10" fill="#0F172A">Any actionable items found?</text>
+<text x="965.18" y="178" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="9.5" fill="#0F172A">[0 Items: Fast Exit]</text>
+<text x="938.18" y="209" text-anchor="end" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="9.5" fill="#0F172A">[Items &gt; 0]</text>
+<text x="847.59" y="60" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="9.5" fill="#0F172A">[Mode B: AGY Remote 03:00 Nightly]</text>
+<text x="736" y="375" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10" fill="#0F172A">Verify contributor trust level?</text>
+<text x="652.5" y="345" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="9.5" fill="#0F172A">[External Non-Owner]</text>
+<text x="819.5" y="345" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="9.5" fill="#0F172A">[Trusted Repo Owner]</text>
+<text x="736" y="583.7" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10" fill="#0F172A">Does change fit core Mission &amp; Scope?</text>
+<text x="652.5" y="553.7" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="9.5" fill="#0F172A">[Fits Core Scope]</text>
+<text x="819.5" y="553.7" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="9.5" fill="#0F172A">[Out of Scope]</text>
+<text x="758" y="868.2" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10" fill="#0F172A">Are CI and Fresh Eval green?</text>
+<text x="716" y="858.7" text-anchor="end" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="9.5" fill="#0F172A">[Red: 1 Auto-Repair]</text>
+<text x="743" y="889.7" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="9.5" fill="#0F172A">[All Green]</text>
+<text x="736" y="996.7" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10" fill="#0F172A">Low-risk routine upgrade (no breaking or Windows COM changes)?</text>
+<text x="638.35" y="966.7" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="9.5" fill="#0F172A">[Yes: Low-Risk &amp; Green]</text>
+<text x="834.48" y="966.7" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="9.5" fill="#0F172A">[No: High-Risk / Windows E2E]</text>
+<text x="375" y="877.7" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="9.5" fill="#0D9488">Fix error and repush once on red CI</text>
+<text x="1060.09" y="197" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="9.5" fill="#2563EB">Exit immediately when queue is empty</text>
+
+<!-- Phase headers -->
+<text x="42" y="26" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="bold" fill="#475569">Phase 1: Dual Entrypoints (Local Macro Overview vs. AGY Remote Nightly Dreaming)</text>
+<text x="42" y="41" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10" fill="#64748B">Compact &lt; 2 MiB / &lt; 100 files package compatible with AGY Remote Personal Skills</text>
+<text x="42" y="297" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="bold" fill="#0D9488">Phase 2: Trust Gate Isolation &amp; Mission Alignment Gate</text>
+<text x="42" y="312" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10" fill="#64748B">Sequential inherit-workspace execution guarding against untrusted code and scope creep</text>
+<text x="42" y="724.7" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="bold" fill="#2563EB">Phase 3: No Eval, No Ship Fresh Eval &amp; Automated CI Gate</text>
+<text x="42" y="739.7" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10" fill="#64748B">Fresh-context evaluation paired with designing-skills skill-hygiene.yml@v1</text>
+<text x="42" y="918.7" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="bold" fill="#D97706">Phase 4: Risk-Tiered Merge &amp; Morning Report</text>
+<text x="42" y="933.7" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10" fill="#64748B">Auto Squash Merge + Release for low-risk green PRs; Ready PR + labels for high-risk</text>
+
+<!-- Legend -->
+<circle cx="338.22" cy="1169.7" r="5" fill="#0F172A"/>
+<circle cx="355.22" cy="1169.7" r="6.5" fill="#FFFFFF" stroke="#0F172A" stroke-width="1.2"/>
+<circle cx="355.22" cy="1169.7" r="3.5" fill="#0F172A"/>
+<text x="369.22" y="1173.2" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="9.5" fill="#334155">Start / End</text>
+<rect x="447.17" y="1162.7" width="24" height="14" rx="4" fill="#FFFFFF" stroke="#334155" stroke-width="1.4"/>
+<text x="477.17" y="1173.2" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="9.5" fill="#334155">Activity</text>
+<polygon points="547.02,1162.7 556.02,1169.7 547.02,1176.7 538.02,1169.7" fill="#FFFFFF" stroke="#334155" stroke-width="1.4"/>
+<text x="562.02" y="1173.2" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="9.5" fill="#334155">Decision / Merge</text>
+<line x1="664.29" y1="1169.7" x2="685.79" y2="1169.7" stroke="#0D9488" stroke-width="1.8"/>
+<polygon points="692.29,1169.7 684.79,1165.9 684.79,1173.5" fill="#0D9488"/>
+<text x="698.29" y="1173.2" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="9.5" fill="#334155">Loop</text>
+<line x1="741.28" y1="1169.7" x2="762.78" y2="1169.7" stroke="#2563EB" stroke-width="1.6"/>
+<polygon points="769.28,1169.7 761.78,1165.9 761.78,1173.5" fill="#2563EB"/>
+<text x="775.28" y="1173.2" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="9.5" fill="#334155">Conditional Jump</text>
+</svg>

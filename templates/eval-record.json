@@ -4,9 +4,10 @@
     "hypothesis_id": "H1",
     "change_type": "fix | extract | propose | prune | guard",
     "eval_method": "baseline_vs_treatment | ablation | ab_comparison | regression",
-    "target": "path/to/workflow-or-tool",
-    "scenario": "Realistic task prompt or input phrased naturally without leaking rules",
+    "target": "relative/path/or/component",
+    "scenario": "Natural user prompt or test scenario (no rule leaking)",
     "edge_case": true,
+    "model": "optional model identifier (e.g., gemini-4-carbon-low)",
     "assertions": [
       "Observable checkable outcome 1",
       "Observable checkable outcome 2"

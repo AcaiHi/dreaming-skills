@@ -1,0 +1,143 @@
+title: dreaming-skills Dual-Mode Evolution & Nightly Dreaming Architecture
+lang: en
+theme: clean
+legend: true
+phase_style: band
+
+phases:
+  - id: phase_entry
+    title: "Phase 1: Dual Entrypoints (Local Macro Overview vs. AGY Remote Nightly Dreaming)"
+    subtitle: Compact < 2 MiB / < 100 files package compatible with AGY Remote Personal Skills
+    color: slate
+    nodes:
+      - type: start
+        id: start
+      - type: choice
+        id: choose_mode
+        label: Select evolution mode?
+        merge: true
+        branches:
+          - guard: "[Mode A: Local Macro Overview]"
+            nodes:
+              - type: step
+                id: mode_a_scan
+                label: Audit 30-day sessions and OSS repos
+                sub: "parse-session scan/grep + skill-lint check"
+                color: teal
+              - type: step
+                id: mode_a_issue
+                label: Surface workarounds and Prune items
+                sub: "Open sanitized Issues via evolution-plan.md"
+                color: slate
+          - guard: "[Mode B: AGY Remote 03:00 Nightly]"
+            nodes:
+              - type: step
+                id: mode_b_queue
+                label: Query allowlisted repos for open items
+                sub: "Fetch agent-patch PRs and agent-feedback Issues"
+                color: blue
+              - type: decision
+                id: has_work
+                label: Any actionable items found?
+                pass_guard: "[Items > 0]"
+                branch_guard: "[0 Items: Fast Exit]"
+                goto: end
+                rail: right
+                rail_label: Exit immediately when queue is empty
+
+  - id: phase_gates
+    title: "Phase 2: Trust Gate Isolation & Mission Alignment Gate"
+    subtitle: Sequential inherit-workspace execution guarding against untrusted code and scope creep
+    color: teal
+    nodes:
+      - type: choice
+        id: trust_gate
+        label: Verify contributor trust level?
+        merge: true
+        branches:
+          - guard: "[External Non-Owner]"
+            nodes:
+              - type: step
+                id: external_readonly
+                label: Review diff via read-only subagent
+                sub: "Never run untrusted code; label needs-maintainer"
+                color: amber
+              - type: end
+                id: end_external
+          - guard: "[Trusted Repo Owner]"
+            nodes:
+              - type: step
+                id: mission_gate
+                label: Run Mission Alignment Gate check
+                sub: "Audit vs target AGENTS.md and designing-skills"
+                color: teal
+      - type: choice
+        id: scope_fit
+        label: Does change fit core Mission & Scope?
+        merge: true
+        branches:
+          - guard: "[Fits Core Scope]"
+            nodes:
+              - type: step
+                id: polish_core
+                label: Integrate workaround or polish Draft PR
+                sub: "Add -race tests, bilingual docs, CHANGELOG.md"
+                color: teal
+          - guard: "[Out of Scope]"
+            nodes:
+              - type: step
+                id: deflect_cookbook
+                label: Deflect to Cookbook or maintainer
+                sub: "Log Explicit Drops and protect core simplicity"
+                color: slate
+
+  - id: phase_eval_ci
+    title: "Phase 3: No Eval, No Ship Fresh Eval & Automated CI Gate"
+    subtitle: Fresh-context evaluation paired with designing-skills skill-hygiene.yml@v1
+    color: blue
+    nodes:
+      - type: step
+        id: fresh_eval
+        label: Execute fresh-context Fresh Eval
+        sub: "Follow eval-playbook.md; save eval-record.json"
+        color: teal
+      - type: step
+        id: push_ci
+        label: Push feature branch to trigger CI
+        sub: "Run skill-hygiene.yml@v1 and footprint guard"
+        color: blue
+      - type: decision
+        id: ci_green
+        label: Are CI and Fresh Eval green?
+        pass_guard: "[All Green]"
+        branch_guard: "[Red: 1 Auto-Repair]"
+        goto: scope_fit
+        rail: left
+        rail_label: Fix error and repush once on red CI
+
+  - id: phase_merge
+    title: "Phase 4: Risk-Tiered Merge & Morning Report"
+    subtitle: Auto Squash Merge + Release for low-risk green PRs; Ready PR + labels for high-risk
+    color: amber
+    nodes:
+      - type: choice
+        id: risk_tier
+        label: Low-risk routine upgrade (no breaking or Windows COM changes)?
+        merge: true
+        branches:
+          - guard: "[Yes: Low-Risk & Green]"
+            nodes:
+              - type: step
+                id: squash_release
+                label: Squash Merge and tag SemVer Release
+                sub: "Emit morning report for local deploy.py --sync-oss"
+                color: teal
+          - guard: "[No: High-Risk / Windows E2E]"
+            nodes:
+              - type: step
+                id: ready_for_human
+                label: Convert to Ready PR for human review
+                sub: "Label needs-maintainer (+ needs-windows-e2e)"
+                color: amber
+      - type: end
+        id: end
