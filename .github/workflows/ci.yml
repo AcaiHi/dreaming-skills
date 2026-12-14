@@ -1,0 +1,37 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  hygiene:
+    uses: AcaiHi/designing-skills/.github/workflows/skill-hygiene.yml@v1
+    with:
+      profile: oss-skill
+      strict: true
+      check_git_log: true
+
+  package-footprint:
+    name: AGY Remote Footprint Guard (< 2 MiB, < 100 files)
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Verify file count and package size
+        run: |
+          file_count=$(find . -path './.git' -prune -o -type f -print | wc -l)
+          total_bytes=$(find . -path './.git' -prune -o -type f -printf '%s\n' | awk '{s+=$1} END {print s+0}')
+          echo "File count (excluding .git): ${file_count} (limit < 100)"
+          echo "Total size (excluding .git): ${total_bytes} bytes (limit < 2097152)"
+          if [ "${file_count}" -ge 100 ]; then
+            echo "::error::Package file count ${file_count} exceeds AGY Remote limit (< 100 files)"
+            exit 1
+          fi
+          if [ "${total_bytes}" -ge 2097152 ]; then
+            echo "::error::Package size ${total_bytes} bytes exceeds AGY Remote limit (< 2 MiB)"
+            exit 1
+          fi

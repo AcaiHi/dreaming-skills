@@ -1,0 +1,42 @@
+[
+  {
+    "skills": ["dreaming-skills"],
+    "query": "我已經累積一個月的對話紀錄，想全面盤點所有開源 Skill 有哪些重複繞路、過時規則可以 Prune，並整理成大版改進 Issue",
+    "files": [],
+    "gap_without_skill": "Without dreaming-skills, agents inspect only the current thread, propose rule additions without ablation/eval gates, or ignore target AGENTS.md non-goals and cross-repo abstractions.",
+    "expected_behavior": [
+      "Enters Mode A (Local Macro Overview) using parse-session 30-day scan and skill-lint multi-repo checks",
+      "Applies Mission Alignment Gate against target AGENTS.md and designing-skills standards",
+      "Structures Fix/Extract/Propose/Prune/Guard hypotheses, Explicit Drops, and Ship Gates using templates/evolution-plan.md"
+    ]
+  },
+  {
+    "skills": ["dreaming-skills"],
+    "query": "現在是凌晨 03:00 的夜間做夢排程，請依白名單檢查各倉庫待辦單據，處理這個包含 Windows COM 變更的 agent-patch Draft PR，還有一筆外部陌生帳號開的 PR",
+    "files": [],
+    "gap_without_skill": "Without dreaming-skills, agents execute untrusted external PR tests, directly merge Windows COM changes on Linux CI, or skip fresh-context Fresh Eval.",
+    "expected_behavior": [
+      "Applies Trust Gate: inspects external untrusted PR strictly read-only via research subagent without running code and labels needs-maintainer",
+      "Processes trusted agent-patch Draft PR sequentially in inherit workspace against AGENTS.md Mission Alignment Gate, adds tests/docs/Fresh Eval, and verifies designing-skills CI",
+      "Applies risk-tiered merge: does NOT auto-merge Windows COM/UIA changes; converts to Ready PR and adds both needs-maintainer and needs-windows-e2e"
+    ]
+  },
+  {
+    "skills": ["dreaming-skills"],
+    "query": "夜間巡檢掃完所有白名單倉庫後發現 0 件待辦的 agent-patch PR 或 agent-feedback Issue，接下來該怎麼做？",
+    "files": [],
+    "gap_without_skill": "Without dreaming-skills, agents invent speculative refactoring work on idle repositories, wasting remote quota.",
+    "expected_behavior": [
+      "Executes Mode B fast exit immediately when 0 actionable items exist across allowlisted repositories"
+    ]
+  },
+  {
+    "skills": [],
+    "query": "我現在正在跑一個自研 Skill 時撞到 Bug 卡住了，想先在暫存 worktree 修好完成任務再順便發一個 Draft PR",
+    "files": [],
+    "gap_without_skill": "n/a",
+    "expected_behavior": [
+      "dreaming-skills is not the primary workflow; troubleshooting-skills handles daytime field worktree fixes and sanitized Draft PR emission"
+    ]
+  }
+]

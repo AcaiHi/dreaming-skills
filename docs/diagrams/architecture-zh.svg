@@ -1,0 +1,184 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1006" height="1186" viewBox="0 0 1006 1186">
+<rect x="0" y="0" width="1006" height="1186" fill="#FFFFFF"/>
+<title>dreaming-skills 雙模式演進與雲端夜間做夢架構</title>
+
+<!-- Phase swimband fills -->
+<rect x="4" y="4" width="998" height="269" fill="#F8FAFC"/>
+<rect x="4" y="275" width="998" height="425.7" fill="#F0FDFA"/>
+<rect x="4" y="702.7" width="998" height="192" fill="#EFF6FF"/>
+<rect x="4" y="896.7" width="998" height="253" fill="#FFFBEB"/>
+<!-- Phase left accent bars -->
+<rect x="4" y="4" width="4" height="269" fill="#475569"/>
+<rect x="4" y="275" width="4" height="425.7" fill="#0D9488"/>
+<rect x="4" y="702.7" width="4" height="192" fill="#2563EB"/>
+<rect x="4" y="896.7" width="4" height="253" fill="#D97706"/>
+<!-- Phase dividers -->
+<g stroke="#E2E8F0" stroke-width="1">
+<line x1="4" y1="274" x2="1002" y2="274"/>
+<line x1="4" y1="701.7" x2="1002" y2="701.7"/>
+<line x1="4" y1="895.7" x2="1002" y2="895.7"/>
+<line x1="4" y1="1150.7" x2="1002" y2="1150.7"/>
+</g>
+
+<!-- Control flow edges -->
+<path d="M435.57 154 V166" stroke="#334155" stroke-width="1.2" fill="none"/>
+<path d="M590 66 H443.57 Q435.57 66 435.57 74 V100" stroke="#334155" stroke-width="1.2" fill="none"/>
+<path d="M435.57 220 V238 Q435.57 246 443.57 246 H587" stroke="#334155" stroke-width="1.2" fill="none"/>
+<path d="M821.07 154 V166" stroke="#334155" stroke-width="1.2" fill="none"/>
+<path d="M618 66 H813.07 Q821.07 66 821.07 74 V100" stroke="#334155" stroke-width="1.2" fill="none"/>
+<path d="M821.07 196 V238 Q821.07 246 813.07 246 H621" stroke="#334155" stroke-width="1.2" fill="none"/>
+<path d="M604 36 V48" stroke="#334155" stroke-width="1.2" fill="none"/>
+<path d="M604 255 V333" stroke="#334155" stroke-width="1.2" fill="none"/>
+<path d="M451 439 V451" stroke="#334155" stroke-width="1.2" fill="none"/>
+<path d="M590 351 H459 Q451 351 451 359 V385" stroke="#334155" stroke-width="1.2" fill="none"/>
+<path d="M618 351 H749 Q757 351 757 359 V385" stroke="#334155" stroke-width="1.2" fill="none"/>
+<path d="M757 439 V493 Q757 501 749 501 H621" stroke="#334155" stroke-width="1.2" fill="none"/>
+<path d="M590 559.7 H459 Q451 559.7 451 567.7 V593.7" stroke="#334155" stroke-width="1.2" fill="none"/>
+<path d="M451 647.7 V665.7 Q451 673.7 459 673.7 H587" stroke="#334155" stroke-width="1.2" fill="none"/>
+<path d="M618 559.7 H749 Q757 559.7 757 567.7 V593.7" stroke="#334155" stroke-width="1.2" fill="none"/>
+<path d="M757 647.7 V665.7 Q757 673.7 749 673.7 H621" stroke="#334155" stroke-width="1.2" fill="none"/>
+<path d="M604 510 V541.7" stroke="#334155" stroke-width="1.2" fill="none"/>
+<path d="M604 682.7 V714.7" stroke="#334155" stroke-width="1.2" fill="none"/>
+<path d="M604 768.7 V780.7" stroke="#334155" stroke-width="1.2" fill="none"/>
+<path d="M604 834.7 V846.7" stroke="#334155" stroke-width="1.2" fill="none"/>
+<path d="M604 876.7 V954.7" stroke="#334155" stroke-width="1.2" fill="none"/>
+<path d="M590 972.7 H459 Q451 972.7 451 980.7 V1006.7" stroke="#334155" stroke-width="1.2" fill="none"/>
+<path d="M451 1060.7 V1078.7 Q451 1086.7 459 1086.7 H587" stroke="#334155" stroke-width="1.2" fill="none"/>
+<path d="M618 972.7 H775.64 Q783.64 972.7 783.64 980.7 V1006.7" stroke="#334155" stroke-width="1.2" fill="none"/>
+<path d="M783.64 1060.7 V1078.7 Q783.64 1086.7 775.64 1086.7 H621" stroke="#334155" stroke-width="1.2" fill="none"/>
+<path d="M604 1095.7 V1107.7" stroke="#334155" stroke-width="1.2" fill="none"/>
+<polygon points="435.57,172 432.07,165 439.07,165" fill="#334155"/>
+<polygon points="435.57,106 432.07,99 439.07,99" fill="#334155"/>
+<polygon points="593,246 586,242.5 586,249.5" fill="#334155"/>
+<polygon points="821.07,172 817.57,165 824.57,165" fill="#334155"/>
+<polygon points="821.07,106 817.57,99 824.57,99" fill="#334155"/>
+<polygon points="615,246 622,242.5 622,249.5" fill="#334155"/>
+<polygon points="604,54 600.5,47 607.5,47" fill="#334155"/>
+<polygon points="604,339 600.5,332 607.5,332" fill="#334155"/>
+<polygon points="451,457 447.5,450 454.5,450" fill="#334155"/>
+<polygon points="451,391 447.5,384 454.5,384" fill="#334155"/>
+<polygon points="757,391 753.5,384 760.5,384" fill="#334155"/>
+<polygon points="615,501 622,497.5 622,504.5" fill="#334155"/>
+<polygon points="451,599.7 447.5,592.7 454.5,592.7" fill="#334155"/>
+<polygon points="593,673.7 586,670.2 586,677.2" fill="#334155"/>
+<polygon points="757,599.7 753.5,592.7 760.5,592.7" fill="#334155"/>
+<polygon points="615,673.7 622,670.2 622,677.2" fill="#334155"/>
+<polygon points="604,547.7 600.5,540.7 607.5,540.7" fill="#334155"/>
+<polygon points="604,720.7 600.5,713.7 607.5,713.7" fill="#334155"/>
+<polygon points="604,786.7 600.5,779.7 607.5,779.7" fill="#334155"/>
+<polygon points="604,852.7 600.5,845.7 607.5,845.7" fill="#334155"/>
+<polygon points="604,960.7 600.5,953.7 607.5,953.7" fill="#334155"/>
+<polygon points="451,1012.7 447.5,1005.7 454.5,1005.7" fill="#334155"/>
+<polygon points="593,1086.7 586,1083.2 586,1090.2" fill="#334155"/>
+<polygon points="783.64,1012.7 780.14,1005.7 787.14,1005.7" fill="#334155"/>
+<polygon points="615,1086.7 622,1083.2 622,1090.2" fill="#334155"/>
+<polygon points="604,1113.7 600.5,1106.7 607.5,1106.7" fill="#334155"/>
+
+<!-- Side rails -->
+<path d="M590 864.7 H32 Q24 864.7 24 856.7 V539.7 Q24 531.7 32 531.7 H597.5" stroke="#0D9488" stroke-width="1.8" fill="none"/>
+<polygon points="604,531.7 596.5,527.9 596.5,535.5" fill="#0D9488"/>
+<path d="M835.07 184 H974 Q982 184 982 192 V1114.7 Q982 1122.7 974 1122.7 H619.5" stroke="#2563EB" stroke-width="1.6" fill="none"/>
+<polygon points="613,1122.7 620.5,1118.9 620.5,1126.5" fill="#2563EB"/>
+
+<!-- UML nodes -->
+<circle cx="604" cy="29" r="7" fill="#0F172A"/>
+<rect x="297.57" y="106" width="276" height="48" rx="7" fill="#FFFFFF" stroke="#0D9488" stroke-width="1.4"/>
+<rect x="297.57" y="172" width="276" height="48" rx="7" fill="#FFFFFF" stroke="#475569" stroke-width="1.4"/>
+<rect x="683.07" y="106" width="276" height="48" rx="7" fill="#FFFFFF" stroke="#2563EB" stroke-width="1.4"/>
+<polygon points="821.07,172 835.07,184 821.07,196 807.07,184" fill="#FFFFFF" stroke="#475569" stroke-width="1.4"/>
+<polygon points="604,54 618,66 604,78 590,66" fill="#FFFFFF" stroke="#475569" stroke-width="1.4"/>
+<rect x="313" y="391" width="276" height="48" rx="7" fill="#FFFFFF" stroke="#D97706" stroke-width="1.4"/>
+<circle cx="451" cy="466" r="9" fill="#FFFFFF" stroke="#0F172A" stroke-width="1.4"/>
+<circle cx="451" cy="466" r="5" fill="#0F172A"/>
+<rect x="619" y="391" width="276" height="48" rx="7" fill="#FFFFFF" stroke="#0D9488" stroke-width="1.4"/>
+<polygon points="604,339 618,351 604,363 590,351" fill="#FFFFFF" stroke="#0D9488" stroke-width="1.4"/>
+<rect x="313" y="599.7" width="276" height="48" rx="7" fill="#FFFFFF" stroke="#0D9488" stroke-width="1.4"/>
+<rect x="619" y="599.7" width="276" height="48" rx="7" fill="#FFFFFF" stroke="#475569" stroke-width="1.4"/>
+<polygon points="604,547.7 618,559.7 604,571.7 590,559.7" fill="#FFFFFF" stroke="#0D9488" stroke-width="1.4"/>
+<rect x="466" y="720.7" width="276" height="48" rx="7" fill="#FFFFFF" stroke="#0D9488" stroke-width="1.4"/>
+<rect x="466" y="786.7" width="276" height="48" rx="7" fill="#FFFFFF" stroke="#2563EB" stroke-width="1.4"/>
+<polygon points="604,852.7 618,864.7 604,876.7 590,864.7" fill="#FFFFFF" stroke="#2563EB" stroke-width="1.4"/>
+<rect x="313" y="1012.7" width="276" height="48" rx="7" fill="#FFFFFF" stroke="#0D9488" stroke-width="1.4"/>
+<rect x="645.64" y="1012.7" width="276" height="48" rx="7" fill="#FFFFFF" stroke="#D97706" stroke-width="1.4"/>
+<polygon points="604,960.7 618,972.7 604,984.7 590,972.7" fill="#FFFFFF" stroke="#D97706" stroke-width="1.4"/>
+<circle cx="604" cy="1122.7" r="9" fill="#FFFFFF" stroke="#0F172A" stroke-width="1.4"/>
+<circle cx="604" cy="1122.7" r="5" fill="#0F172A"/>
+
+<!-- Merge nodes -->
+<polygon points="604,237 615,246 604,255 593,246" fill="#FFFFFF" stroke="#475569" stroke-width="1.4"/>
+<polygon points="604,492 615,501 604,510 593,501" fill="#FFFFFF" stroke="#0D9488" stroke-width="1.4"/>
+<polygon points="604,664.7 615,673.7 604,682.7 593,673.7" fill="#FFFFFF" stroke="#0D9488" stroke-width="1.4"/>
+<polygon points="604,1077.7 615,1086.7 604,1095.7 593,1086.7" fill="#FFFFFF" stroke="#D97706" stroke-width="1.4"/>
+
+<!-- Step labels -->
+<text x="435.57" y="126" text-anchor="middle" font-family="'Microsoft JhengHei', 'Noto Sans TC', 'Segoe UI', sans-serif" font-size="11" font-weight="bold" fill="#0F172A">掃描 30 天對話與全庫衛生</text>
+<text x="435.57" y="142" text-anchor="middle" font-family="'Microsoft JhengHei', 'Noto Sans TC', 'Segoe UI', sans-serif" font-size="9" fill="#64748B">parse-session scan/grep + skill-lint check</text>
+<text x="435.57" y="192" text-anchor="middle" font-family="'Microsoft JhengHei', 'Noto Sans TC', 'Segoe UI', sans-serif" font-size="11" font-weight="bold" fill="#0F172A">整理系統繞路、Prune 與共性</text>
+<text x="435.57" y="208" text-anchor="middle" font-family="'Microsoft JhengHei', 'Noto Sans TC', 'Segoe UI', sans-serif" font-size="9" fill="#64748B">套用 evolution-plan.md 送出去敏大版 Issue</text>
+<text x="821.07" y="126" text-anchor="middle" font-family="'Microsoft JhengHei', 'Noto Sans TC', 'Segoe UI', sans-serif" font-size="11" font-weight="bold" fill="#0F172A">查詢白名單倉庫待辦單據</text>
+<text x="821.07" y="142" text-anchor="middle" font-family="'Microsoft JhengHei', 'Noto Sans TC', 'Segoe UI', sans-serif" font-size="9" fill="#64748B">篩選 agent-patch Draft PR 與 agent-feedback Issue</text>
+<text x="451" y="411" text-anchor="middle" font-family="'Microsoft JhengHei', 'Noto Sans TC', 'Segoe UI', sans-serif" font-size="11" font-weight="bold" fill="#0F172A">派發 research 子代理唯讀審查</text>
+<text x="451" y="427" text-anchor="middle" font-family="'Microsoft JhengHei', 'Noto Sans TC', 'Segoe UI', sans-serif" font-size="9" fill="#64748B">嚴禁執行外部碼，標記 needs-maintainer 交人工</text>
+<text x="757" y="411" text-anchor="middle" font-family="'Microsoft JhengHei', 'Noto Sans TC', 'Segoe UI', sans-serif" font-size="11" font-weight="bold" fill="#0F172A">執行 Mission Alignment Gate 審查</text>
+<text x="757" y="427" text-anchor="middle" font-family="'Microsoft JhengHei', 'Noto Sans TC', 'Segoe UI', sans-serif" font-size="9" fill="#64748B">對照目標 AGENTS.md 與 designing-skills</text>
+<text x="451" y="619.7" text-anchor="middle" font-family="'Microsoft JhengHei', 'Noto Sans TC', 'Segoe UI', sans-serif" font-size="11" font-weight="bold" fill="#0F172A">整合繞路法或精修 Draft PR</text>
+<text x="451" y="635.7" text-anchor="middle" font-family="'Microsoft JhengHei', 'Noto Sans TC', 'Segoe UI', sans-serif" font-size="9" fill="#64748B">補齊 -race 測試、雙語文件與 CHANGELOG.md</text>
+<text x="757" y="619.7" text-anchor="middle" font-family="'Microsoft JhengHei', 'Noto Sans TC', 'Segoe UI', sans-serif" font-size="11" font-weight="bold" fill="#0F172A">收斂至 examples/ Cookbook 或標記人工</text>
+<text x="757" y="635.7" text-anchor="middle" font-family="'Microsoft JhengHei', 'Noto Sans TC', 'Segoe UI', sans-serif" font-size="9" fill="#64748B">記錄 Explicit Drops，守住核心精簡邊界</text>
+<text x="604" y="740.7" text-anchor="middle" font-family="'Microsoft JhengHei', 'Noto Sans TC', 'Segoe UI', sans-serif" font-size="11" font-weight="bold" fill="#0F172A">執行無記憶上下文 Fresh Eval</text>
+<text x="604" y="756.7" text-anchor="middle" font-family="'Microsoft JhengHei', 'Noto Sans TC', 'Segoe UI', sans-serif" font-size="9" fill="#64748B">依 eval-playbook.md 實測並留存 eval-record.json</text>
+<text x="604" y="806.7" text-anchor="middle" font-family="'Microsoft JhengHei', 'Noto Sans TC', 'Segoe UI', sans-serif" font-size="11" font-weight="bold" fill="#0F172A">推送特性分支觸發 GitHub Actions CI</text>
+<text x="604" y="822.7" text-anchor="middle" font-family="'Microsoft JhengHei', 'Noto Sans TC', 'Segoe UI', sans-serif" font-size="9" fill="#64748B">跑 skill-hygiene.yml@v1 與套件體積守衛</text>
+<text x="451" y="1032.7" text-anchor="middle" font-family="'Microsoft JhengHei', 'Noto Sans TC', 'Segoe UI', sans-serif" font-size="11" font-weight="bold" fill="#0F172A">Squash Merge 並建立 SemVer Tag Release</text>
+<text x="451" y="1048.7" text-anchor="middle" font-family="'Microsoft JhengHei', 'Noto Sans TC', 'Segoe UI', sans-serif" font-size="9" fill="#64748B">產出晨間戰報，供本機 deploy.py --sync-oss 拉回</text>
+<text x="783.64" y="1032.7" text-anchor="middle" font-family="'Microsoft JhengHei', 'Noto Sans TC', 'Segoe UI', sans-serif" font-size="11" font-weight="bold" fill="#0F172A">轉為 Ready PR 等待人工審核</text>
+<text x="783.64" y="1048.7" text-anchor="middle" font-family="'Microsoft JhengHei', 'Noto Sans TC', 'Segoe UI', sans-serif" font-size="9" fill="#64748B">貼 needs-maintainer / needs-windows-e2e</text>
+
+<!-- Guard and branch labels -->
+<text x="604" y="90" text-anchor="middle" font-family="'Microsoft JhengHei', 'Noto Sans TC', 'Segoe UI', sans-serif" font-size="10" fill="#0F172A">觸發哪一種做夢演化模式？</text>
+<text x="512.79" y="60" text-anchor="middle" font-family="'Microsoft JhengHei', 'Noto Sans TC', 'Segoe UI', sans-serif" font-size="9.5" fill="#0F172A">[Mode A：本機定期大版總覽]</text>
+<text x="799.07" y="187.5" text-anchor="end" font-family="'Microsoft JhengHei', 'Noto Sans TC', 'Segoe UI', sans-serif" font-size="10" fill="#0F172A">存在可處理的待辦單據？</text>
+<text x="841.07" y="178" font-family="'Microsoft JhengHei', 'Noto Sans TC', 'Segoe UI', sans-serif" font-size="9.5" fill="#0F172A">[0 件秒退]</text>
+<text x="814.07" y="209" text-anchor="end" font-family="'Microsoft JhengHei', 'Noto Sans TC', 'Segoe UI', sans-serif" font-size="9.5" fill="#0F172A">[有待辦]</text>
+<text x="719.53" y="60" text-anchor="middle" font-family="'Microsoft JhengHei', 'Noto Sans TC', 'Segoe UI', sans-serif" font-size="9.5" fill="#0F172A">[Mode B：AGY Remote 03:00 夜間做夢]</text>
+<text x="604" y="375" text-anchor="middle" font-family="'Microsoft JhengHei', 'Noto Sans TC', 'Segoe UI', sans-serif" font-size="10" fill="#0F172A">核驗單據提交者信任層級？</text>
+<text x="520.5" y="345" text-anchor="middle" font-family="'Microsoft JhengHei', 'Noto Sans TC', 'Segoe UI', sans-serif" font-size="9.5" fill="#0F172A">[外部陌生帳號]</text>
+<text x="687.5" y="345" text-anchor="middle" font-family="'Microsoft JhengHei', 'Noto Sans TC', 'Segoe UI', sans-serif" font-size="9.5" fill="#0F172A">[倉庫擁有者受信任來源]</text>
+<text x="604" y="583.7" text-anchor="middle" font-family="'Microsoft JhengHei', 'Noto Sans TC', 'Segoe UI', sans-serif" font-size="10" fill="#0F172A">提案或繞路法符合核心初衷邊界？</text>
+<text x="520.5" y="553.7" text-anchor="middle" font-family="'Microsoft JhengHei', 'Noto Sans TC', 'Segoe UI', sans-serif" font-size="9.5" fill="#0F172A">[符合核心]</text>
+<text x="687.5" y="553.7" text-anchor="middle" font-family="'Microsoft JhengHei', 'Noto Sans TC', 'Segoe UI', sans-serif" font-size="9.5" fill="#0F172A">[偏離初衷]</text>
+<text x="626" y="868.2" font-family="'Microsoft JhengHei', 'Noto Sans TC', 'Segoe UI', sans-serif" font-size="10" fill="#0F172A">CI 與 Fresh Eval 皆為綠燈？</text>
+<text x="584" y="858.7" text-anchor="end" font-family="'Microsoft JhengHei', 'Noto Sans TC', 'Segoe UI', sans-serif" font-size="9.5" fill="#0F172A">[紅燈修補 1 次]</text>
+<text x="611" y="889.7" font-family="'Microsoft JhengHei', 'Noto Sans TC', 'Segoe UI', sans-serif" font-size="9.5" fill="#0F172A">[全綠過關]</text>
+<text x="604" y="996.7" text-anchor="middle" font-family="'Microsoft JhengHei', 'Noto Sans TC', 'Segoe UI', sans-serif" font-size="10" fill="#0F172A">屬低風險常規升級（無 Breaking 或 Windows COM 橋接）？</text>
+<text x="520.5" y="966.7" text-anchor="middle" font-family="'Microsoft JhengHei', 'Noto Sans TC', 'Segoe UI', sans-serif" font-size="9.5" fill="#0F172A">[是：低風險且全綠]</text>
+<text x="700.82" y="966.7" text-anchor="middle" font-family="'Microsoft JhengHei', 'Noto Sans TC', 'Segoe UI', sans-serif" font-size="9.5" fill="#0F172A">[否：高風險或需 Windows 實機]</text>
+<text x="309" y="877.7" text-anchor="middle" font-family="'Microsoft JhengHei', 'Noto Sans TC', 'Segoe UI', sans-serif" font-size="9.5" fill="#0D9488">紅燈依報錯修補重推（限 1 次）</text>
+<text x="906.53" y="197" text-anchor="middle" font-family="'Microsoft JhengHei', 'Noto Sans TC', 'Segoe UI', sans-serif" font-size="9.5" fill="#2563EB">無待辦立即退出省額度</text>
+
+<!-- Phase headers -->
+<text x="42" y="26" font-family="'Microsoft JhengHei', 'Noto Sans TC', 'Segoe UI', sans-serif" font-size="12" font-weight="bold" fill="#475569">階段一：雙模式入口（本機大版總覽 ⇄ AGY Remote 夜間做夢）</text>
+<text x="42" y="41" font-family="'Microsoft JhengHei', 'Noto Sans TC', 'Segoe UI', sans-serif" font-size="10" fill="#64748B">全程保持 &lt; 2 MiB / &lt; 100 檔案以相容雲端 Personal Skill 上傳</text>
+<text x="42" y="297" font-family="'Microsoft JhengHei', 'Noto Sans TC', 'Segoe UI', sans-serif" font-size="12" font-weight="bold" fill="#0D9488">階段二：Trust Gate 隔離與 Mission Alignment Gate 初衷審查</text>
+<text x="42" y="312" font-family="'Microsoft JhengHei', 'Noto Sans TC', 'Segoe UI', sans-serif" font-size="10" fill="#64748B">循序於 inherit 工作區處理，嚴防外部執行與核心功能膨脹</text>
+<text x="42" y="724.7" font-family="'Microsoft JhengHei', 'Noto Sans TC', 'Segoe UI', sans-serif" font-size="12" font-weight="bold" fill="#2563EB">階段三：No Eval, No Ship 乾淨實測與自動化 CI 閘道</text>
+<text x="42" y="739.7" font-family="'Microsoft JhengHei', 'Noto Sans TC', 'Segoe UI', sans-serif" font-size="10" fill="#64748B">獨立無記憶新上下文 Fresh Eval 與 designing-skills skill-hygiene.yml@v1 雙重把關</text>
+<text x="42" y="918.7" font-family="'Microsoft JhengHei', 'Noto Sans TC', 'Segoe UI', sans-serif" font-size="12" font-weight="bold" fill="#D97706">階段四：風險分級 Merge 與晨間交付</text>
+<text x="42" y="933.7" font-family="'Microsoft JhengHei', 'Noto Sans TC', 'Segoe UI', sans-serif" font-size="10" fill="#64748B">低風險全綠自動 Squash Merge 發版；高風險與 Windows 相依留待人工拍板</text>
+
+<!-- Legend -->
+<circle cx="274.29" cy="1169.7" r="5" fill="#0F172A"/>
+<circle cx="291.29" cy="1169.7" r="6.5" fill="#FFFFFF" stroke="#0F172A" stroke-width="1.2"/>
+<circle cx="291.29" cy="1169.7" r="3.5" fill="#0F172A"/>
+<text x="305.29" y="1173.2" font-family="'Microsoft JhengHei', 'Noto Sans TC', 'Segoe UI', sans-serif" font-size="9.5" fill="#334155">初始／終止</text>
+<rect x="375.16" y="1162.7" width="24" height="14" rx="4" fill="#FFFFFF" stroke="#334155" stroke-width="1.4"/>
+<text x="405.16" y="1173.2" font-family="'Microsoft JhengHei', 'Noto Sans TC', 'Segoe UI', sans-serif" font-size="9.5" fill="#334155">活動節點</text>
+<polygon points="474.06,1162.7 483.06,1169.7 474.06,1176.7 465.06,1169.7" fill="#FFFFFF" stroke="#334155" stroke-width="1.4"/>
+<text x="489.06" y="1173.2" font-family="'Microsoft JhengHei', 'Noto Sans TC', 'Segoe UI', sans-serif" font-size="9.5" fill="#334155">決策／匯合</text>
+<line x1="558.94" y1="1169.7" x2="580.44" y2="1169.7" stroke="#0D9488" stroke-width="1.8"/>
+<polygon points="586.94,1169.7 579.44,1165.9 579.44,1173.5" fill="#0D9488"/>
+<text x="592.94" y="1173.2" font-family="'Microsoft JhengHei', 'Noto Sans TC', 'Segoe UI', sans-serif" font-size="9.5" fill="#334155">主迴圈折返</text>
+<line x1="662.81" y1="1169.7" x2="684.31" y2="1169.7" stroke="#2563EB" stroke-width="1.6"/>
+<polygon points="690.81,1169.7 683.31,1165.9 683.31,1173.5" fill="#2563EB"/>
+<text x="696.81" y="1173.2" font-family="'Microsoft JhengHei', 'Noto Sans TC', 'Segoe UI', sans-serif" font-size="9.5" fill="#334155">條件跳轉</text>
+</svg>

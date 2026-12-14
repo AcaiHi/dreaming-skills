@@ -1,0 +1,143 @@
+title: dreaming-skills 雙模式演進與雲端夜間做夢架構
+lang: zh
+theme: clean
+legend: true
+phase_style: band
+
+phases:
+  - id: phase_entry
+    title: 階段一：雙模式入口（本機大版總覽 ⇄ AGY Remote 夜間做夢）
+    subtitle: 全程保持 < 2 MiB / < 100 檔案以相容雲端 Personal Skill 上傳
+    color: slate
+    nodes:
+      - type: start
+        id: start
+      - type: choice
+        id: choose_mode
+        label: 觸發哪一種做夢演化模式？
+        merge: true
+        branches:
+          - guard: "[Mode A：本機定期大版總覽]"
+            nodes:
+              - type: step
+                id: mode_a_scan
+                label: 掃描 30 天對話與全庫衛生
+                sub: "parse-session scan/grep + skill-lint check"
+                color: teal
+              - type: step
+                id: mode_a_issue
+                label: 整理系統繞路、Prune 與共性
+                sub: "套用 evolution-plan.md 送出去敏大版 Issue"
+                color: slate
+          - guard: "[Mode B：AGY Remote 03:00 夜間做夢]"
+            nodes:
+              - type: step
+                id: mode_b_queue
+                label: 查詢白名單倉庫待辦單據
+                sub: "篩選 agent-patch Draft PR 與 agent-feedback Issue"
+                color: blue
+              - type: decision
+                id: has_work
+                label: 存在可處理的待辦單據？
+                pass_guard: "[有待辦]"
+                branch_guard: "[0 件秒退]"
+                goto: end
+                rail: right
+                rail_label: 無待辦立即退出省額度
+
+  - id: phase_gates
+    title: 階段二：Trust Gate 隔離與 Mission Alignment Gate 初衷審查
+    subtitle: 循序於 inherit 工作區處理，嚴防外部執行與核心功能膨脹
+    color: teal
+    nodes:
+      - type: choice
+        id: trust_gate
+        label: 核驗單據提交者信任層級？
+        merge: true
+        branches:
+          - guard: "[外部陌生帳號]"
+            nodes:
+              - type: step
+                id: external_readonly
+                label: 派發 research 子代理唯讀審查
+                sub: "嚴禁執行外部碼，標記 needs-maintainer 交人工"
+                color: amber
+              - type: end
+                id: end_external
+          - guard: "[倉庫擁有者受信任來源]"
+            nodes:
+              - type: step
+                id: mission_gate
+                label: 執行 Mission Alignment Gate 審查
+                sub: "對照目標 AGENTS.md 與 designing-skills"
+                color: teal
+      - type: choice
+        id: scope_fit
+        label: 提案或繞路法符合核心初衷邊界？
+        merge: true
+        branches:
+          - guard: "[符合核心]"
+            nodes:
+              - type: step
+                id: polish_core
+                label: 整合繞路法或精修 Draft PR
+                sub: "補齊 -race 測試、雙語文件與 CHANGELOG.md"
+                color: teal
+          - guard: "[偏離初衷]"
+            nodes:
+              - type: step
+                id: deflect_cookbook
+                label: 收斂至 examples/ Cookbook 或標記人工
+                sub: "記錄 Explicit Drops，守住核心精簡邊界"
+                color: slate
+
+  - id: phase_eval_ci
+    title: 階段三：No Eval, No Ship 乾淨實測與自動化 CI 閘道
+    subtitle: 獨立無記憶新上下文 Fresh Eval 與 designing-skills skill-hygiene.yml@v1 雙重把關
+    color: blue
+    nodes:
+      - type: step
+        id: fresh_eval
+        label: 執行無記憶上下文 Fresh Eval
+        sub: "依 eval-playbook.md 實測並留存 eval-record.json"
+        color: teal
+      - type: step
+        id: push_ci
+        label: 推送特性分支觸發 GitHub Actions CI
+        sub: "跑 skill-hygiene.yml@v1 與套件體積守衛"
+        color: blue
+      - type: decision
+        id: ci_green
+        label: CI 與 Fresh Eval 皆為綠燈？
+        pass_guard: "[全綠過關]"
+        branch_guard: "[紅燈修補 1 次]"
+        goto: scope_fit
+        rail: left
+        rail_label: 紅燈依報錯修補重推（限 1 次）
+
+  - id: phase_merge
+    title: 階段四：風險分級 Merge 與晨間交付
+    subtitle: 低風險全綠自動 Squash Merge 發版；高風險與 Windows 相依留待人工拍板
+    color: amber
+    nodes:
+      - type: choice
+        id: risk_tier
+        label: 屬低風險常規升級（無 Breaking 或 Windows COM 橋接）？
+        merge: true
+        branches:
+          - guard: "[是：低風險且全綠]"
+            nodes:
+              - type: step
+                id: squash_release
+                label: Squash Merge 並建立 SemVer Tag Release
+                sub: "產出晨間戰報，供本機 deploy.py --sync-oss 拉回"
+                color: teal
+          - guard: "[否：高風險或需 Windows 實機]"
+            nodes:
+              - type: step
+                id: ready_for_human
+                label: 轉為 Ready PR 等待人工審核
+                sub: "貼 needs-maintainer / needs-windows-e2e"
+                color: amber
+      - type: end
+        id: end
